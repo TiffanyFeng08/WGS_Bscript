@@ -132,8 +132,8 @@ The summary uses existing reports rather than reanalyzing sequence data. It is i
 | SPAdes | Isolate genome assembly | 4.2.0; StdEnv/2023 |
 | BBMap / reformat.sh | Contig filtering and read mapping | 39.06; StdEnv/2023 |
 | SAMtools | BAM sorting, indexing, coverage and flagstat | 1.22.1; StdEnv/2023 |
-| QUAST | Assembly statistics | 5.2.0; verify final StdEnv |
-| Qualimap | BAM quality assessment | 2.3; verify final StdEnv |
+| QUAST | Assembly statistics | 5.2.0; StdEnv/2020 |
+| Qualimap | BAM quality assessment | 2.3; StdEnv/2023 |
 | Prokka | Bacterial genome annotation | 1.14.5; StdEnv/2020 |
 
 Versions are taken from the supplied README; confirm against the final scripts and successful logs before release. QUAST and Qualimap module environments were corrected during testing, so their earlier environment settings must not be assumed to be the final ones. Use `module list` and `module spider TOOL/VERSION` to check prerequisites.
